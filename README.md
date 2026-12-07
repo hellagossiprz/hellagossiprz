@@ -1,16 +1,13 @@
-## Hi there 👋
+### just hellagossiprz, writing code 👋
 
-<!--
-**hellagossiprz/hellagossiprz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast turning messy datasets into clear, actionable stories. Based in Singapore.
 
-Here are some ideas to get you started:
+- 📚 Currently reading whatever the docs link to
+- 🤔 Thinking about ETL pipelines
+- ☕ Powered by coffee and late-night commits
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=hellagossiprz&hide_border=true&theme=rogue" alt="Contribution graph" />
+
+<img width="99%" src="https://github-profile-trophy.vercel.app/?username=hellagossiprz&theme=gruvbox&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+
+<img src="https://img.shields.io/badge/Jupyter-39d353?style=for-the-badge&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/NumPy-39d353?style=for-the-badge&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/DuckDB-39d353?style=for-the-badge&logoColor=white" alt="DuckDB" /> <img src="https://img.shields.io/badge/Python-39d353?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Pandas-39d353?style=for-the-badge&logoColor=white" alt="Pandas" />
